@@ -34,7 +34,7 @@ function Contact() {
             <div className="contact-icon">📞</div>
             <h3>Phone</h3>
             <p>
-              <a href="tel:+918600600700">+91-0987654321</a>
+              <a href="tel:+918600600700">+91-123456789</a>
             </p>
           </div>
 
